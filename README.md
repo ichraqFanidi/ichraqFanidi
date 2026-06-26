@@ -1,5 +1,12 @@
-## Hi there 👋
+# Hi, I'm Ichraq Fanidi 👋
 
+## Junior Full-Stack Developer
+
+I'm a Junior Full-Stack Developer passionate about building modern web applications and AI-powered solutions.
+
+I enjoy creating scalable, user-friendly applications and continuously learning new technologies.
+
+Currently looking for opportunities as a Full-Stack Developer.
 <!--
 **ichraqFanidi/ichraqFanidi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
